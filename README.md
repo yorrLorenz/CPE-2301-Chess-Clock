@@ -1,0 +1,2 @@
+# CPE-2301-Chess-Clock
+LOGIC CIRCUITS AND DESIGN Final Project
